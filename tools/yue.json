@@ -1,0 +1,27 @@
+{
+  "name": "yue",
+  "seed": 2307,
+  "gender": 0,
+  "age": 0.65,
+  "muscle": 0.74,
+  "weight": 0.66,
+  "height": 0.47,
+  "proportions": 0.66,
+  "african": 0.13,
+  "asian": 0.79,
+  "caucasian": 0.08,
+  "eyes": "darkbrown",
+  "eyebrows": "eyebrow003",
+  "hair": "rehmanpolanski_hair_bun_brown",
+  "outfit": "none",
+  "top": "tunic",
+  "bottom": "trousers",
+  "garmentStyles": {
+    "tunic": {"pattern": "solid", "color": "#f2eacf"},
+    "trousers": {"pattern": "solid", "color": "#faeedb"}
+  },
+  "shoes": "shoes04",
+  "detail": "medium",
+  "rig": "game",
+  "restPose": "A"
+}

@@ -1,0 +1,12 @@
+{
+  "measurement": "Native frame interval including swap, display and scheduling",
+  "p50_ms": 54.03590202331543,
+  "p95_ms": 72.7853775024414,
+  "p99_ms": 79.41722869873047,
+  "preset": "Enhanced",
+  "resolution": [
+    1280.0,
+    800.0
+  ],
+  "sample_count": 96
+}

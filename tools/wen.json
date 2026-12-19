@@ -1,0 +1,28 @@
+{
+  "name": "wen",
+  "seed": 42,
+  "gender": 0,
+  "age": 0.60,
+  "muscle": 0.57,
+  "weight": 0.52,
+  "height": 0.55,
+  "proportions": 0.71,
+  "african": 0.06,
+  "asian": 0.89,
+  "caucasian": 0.05,
+  "eyes": "darkbrown",
+  "eyebrows": "eyebrow011",
+  "hair": "elvs_reverse_french_braid_bun",
+  "earrings": "big_hoops",
+  "outfit": "none",
+  "top": "long_tunic",
+  "bottom": "wrapper_long",
+  "garmentStyles": {
+    "long_tunic": {"pattern": "solid", "color": "#edcebc"},
+    "wrapper_long": {"pattern": "solid", "color": "#fff9e6"}
+  },
+  "shoes": "shoes04",
+  "detail": "medium",
+  "rig": "game",
+  "restPose": "A"
+}

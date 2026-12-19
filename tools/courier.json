@@ -1,0 +1,27 @@
+{
+  "name": "wayfarer",
+  "gender": 1,
+  "age": 0.57,
+  "muscle": 0.76,
+  "weight": 0.52,
+  "height": 0.53,
+  "proportions": 0.75,
+  "african": 0.03,
+  "asian": 0.84,
+  "caucasian": 0.13,
+  "modifiers": {
+    "chin/chin-width": 0.25,
+    "chin/chin-prominent": 0.1,
+    "neck/neck-scale-horiz": 0.12,
+    "head/head-square": 0.10
+  },
+  "eyes": "darkbrown",
+  "eyebrows": "eyebrow003",
+  "hair": "rehmanpolanski_hair_bun_brown",
+  "hairTint": "#5e5751",
+  "outfit": "mindfront_kimono",
+  "shoes": "shoes04",
+  "detail": "medium",
+  "rig": "game",
+  "restPose": "A"
+}

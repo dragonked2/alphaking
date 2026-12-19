@@ -1,0 +1,23 @@
+{
+  "name": "lin",
+  "seed": 41,
+  "gender": 1,
+  "age": 0.87,
+  "muscle": 0.41,
+  "weight": 0.47,
+  "height": 0.52,
+  "proportions": 0.50,
+  "african": 0.02,
+  "asian": 0.93,
+  "caucasian": 0.05,
+  "eyes": "darkbrown",
+  "eyebrows": "eyebrow003",
+  "hair": "rehmanpolanski_hair_bun_brown",
+  "facialHair": "full_beard",
+  "beardColor": "#dbd5cc",
+  "outfit": "mindfront_kimono",
+  "shoes": "shoes04",
+  "detail": "medium",
+  "rig": "game",
+  "restPose": "A"
+}

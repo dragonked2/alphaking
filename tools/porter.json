@@ -1,0 +1,27 @@
+{
+  "name": "porter",
+  "seed": 43,
+  "gender": 1,
+  "age": 0.54,
+  "muscle": 0.85,
+  "weight": 0.61,
+  "height": 0.57,
+  "proportions": 0.73,
+  "african": 0.14,
+  "asian": 0.77,
+  "caucasian": 0.09,
+  "eyes": "darkbrown",
+  "eyebrows": "eyebrow003",
+  "hair": "short04",
+  "outfit": "none",
+  "top": "tunic",
+  "bottom": "trousers",
+  "garmentStyles": {
+    "tunic": {"pattern": "solid", "color": "#fffcec"},
+    "trousers": {"pattern": "solid", "color": "#ffede2"}
+  },
+  "shoes": "shoes04",
+  "detail": "medium",
+  "rig": "game",
+  "restPose": "A"
+}

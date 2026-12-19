@@ -1,0 +1,28 @@
+{
+  "workload": "Moving clients in town; loopback request to next world snapshot",
+  "notes": "Includes protocol pacing and serialization; excludes native rendering, real WAN latency and mass player capacity.",
+  "protocol": 3,
+  "runs": [
+    {
+      "clients": 1,
+      "samples": 100,
+      "p50_ms": 25.381,
+      "p95_ms": 25.632,
+      "p99_ms": 32.894
+    },
+    {
+      "clients": 4,
+      "samples": 400,
+      "p50_ms": 25.318,
+      "p95_ms": 25.76,
+      "p99_ms": 29.766
+    },
+    {
+      "clients": 16,
+      "samples": 1600,
+      "p50_ms": 25.327,
+      "p95_ms": 25.79,
+      "p99_ms": 29.831
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+name: Native desktop builds
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  desktop:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-2025, macos-14]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Native Linux build dependencies
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y libx11-dev libxi-dev libgl1-mesa-dev libasound2-dev
+      - run: rustup show
+      - run: cargo fmt --all -- --check
+      - run: cargo test --locked --release
+      - run: cargo build --locked --release --bins
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lantern-vale-${{ matrix.os }}
+          path: |
+            target/release/lantern-vale
+            target/release/vale-server
+            target/release/lantern-vale.exe
+            target/release/vale-server.exe
+          if-no-files-found: error

@@ -1,0 +1,121 @@
+{
+  "subject": "Jade Pass market, 1280x720 window, Low, fog off, standing, private no-save playtest; alternating release builds",
+  "renderer": "Linux Debian 13 x86_64, Mesa software OpenGL via Xvfb, forced LP_NUM_THREADS=4",
+  "limitations": "96 frame intervals per run (three per build). Software renderer comparison only. No Windows GPU, movement, minimum spec or multiplayer claim.",
+  "releases": {
+    "v16": {
+      "runs": [
+        {
+          "measurement": "Native frame interval including swap, display and scheduling",
+          "p50_ms": 76.5676498413086,
+          "p95_ms": 94.68626976013184,
+          "p99_ms": 160.80451011657715,
+          "preset": "Low",
+          "resolution": [
+            1280.0,
+            720.0
+          ],
+          "sample_count": 96
+        },
+        {
+          "measurement": "Native frame interval including swap, display and scheduling",
+          "p50_ms": 80.01232147216797,
+          "p95_ms": 100.06022453308105,
+          "p99_ms": 128.98612022399902,
+          "preset": "Low",
+          "resolution": [
+            1280.0,
+            720.0
+          ],
+          "sample_count": 96
+        },
+        {
+          "measurement": "Native frame interval including swap, display and scheduling",
+          "p50_ms": 82.95369148254395,
+          "p95_ms": 100.7378101348877,
+          "p99_ms": 127.47311592102051,
+          "preset": "Low",
+          "resolution": [
+            1280.0,
+            720.0
+          ],
+          "sample_count": 96
+        }
+      ],
+      "median_of_run_percentiles_ms": {
+        "p50_ms": 80.01,
+        "p95_ms": 100.06,
+        "p99_ms": 128.99
+      }
+    },
+    "v17": {
+      "runs": [
+        {
+          "last_frame_static_batches_visible": 70,
+          "last_frame_static_triangles_submitted": 56861,
+          "measurement": "Native frame interval including swap, display and scheduling",
+          "p50_ms": 58.75134468078613,
+          "p95_ms": 75.592041015625,
+          "p99_ms": 91.79282188415527,
+          "preset": "Low",
+          "resolution": [
+            1280.0,
+            720.0
+          ],
+          "sample_count": 96,
+          "scene_resolution": [
+            960,
+            540
+          ],
+          "static_batches_total": 74,
+          "static_triangles_total": 59041
+        },
+        {
+          "last_frame_static_batches_visible": 70,
+          "last_frame_static_triangles_submitted": 56861,
+          "measurement": "Native frame interval including swap, display and scheduling",
+          "p50_ms": 59.70883369445801,
+          "p95_ms": 81.83121681213379,
+          "p99_ms": 105.53479194641113,
+          "preset": "Low",
+          "resolution": [
+            1280.0,
+            720.0
+          ],
+          "sample_count": 96,
+          "scene_resolution": [
+            960,
+            540
+          ],
+          "static_batches_total": 74,
+          "static_triangles_total": 59041
+        },
+        {
+          "last_frame_static_batches_visible": 70,
+          "last_frame_static_triangles_submitted": 56861,
+          "measurement": "Native frame interval including swap, display and scheduling",
+          "p50_ms": 65.14692306518555,
+          "p95_ms": 84.48481559753418,
+          "p99_ms": 130.76138496398926,
+          "preset": "Low",
+          "resolution": [
+            1280.0,
+            720.0
+          ],
+          "sample_count": 96,
+          "scene_resolution": [
+            960,
+            540
+          ],
+          "static_batches_total": 74,
+          "static_triangles_total": 59041
+        }
+      ],
+      "median_of_run_percentiles_ms": {
+        "p50_ms": 59.71,
+        "p95_ms": 81.83,
+        "p99_ms": 105.53
+      }
+    }
+  }
+}
